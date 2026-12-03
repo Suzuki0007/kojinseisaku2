@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "resourcepath.h"
 #include "skyspherecomponent.h"
 

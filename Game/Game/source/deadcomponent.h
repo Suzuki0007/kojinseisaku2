@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "healthcomponent.h"
 
 class DeadComponent : public HealthComponent

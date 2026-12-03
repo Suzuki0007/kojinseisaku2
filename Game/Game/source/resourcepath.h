@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "pch.h"
 
 // std::string_view_literalsとはstd::string_view型を一瞬で作成することができる。

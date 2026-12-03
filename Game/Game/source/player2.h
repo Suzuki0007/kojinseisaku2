@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "playerbase.h"
 class Player2 : public PlayerBase
 {

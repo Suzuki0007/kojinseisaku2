@@ -353,22 +353,33 @@ bool ModeGame::Process()
 			if(remaining < 0) remaining = 0;
 			if(_final_remaining_time < 0) _final_remaining_time = remaining;
 		}
+
+		//// 制限時間のカウントダウン
+		//unsigned long elapsed_ms = GetModeTm();
+		//int elapsed_sec = static_cast<int>(elapsed_ms / 1000);
+		//int remaining = _time_limit - elapsed_sec;
+		//if(remaining <= 0)
+		//{
+		//	_is_gameover = true;
+		//	ModeServer::GetInstance()->SkipProcessUnderLayer();
+		//	if(_final_remaining_time < 0) _final_remaining_time = 0;
+		//}
 	}
 
 	// ---------------------------------------------------------
 	// C. 【共通】現在のサブシーン（WorldScene / BattleScene）の更新
 	// ---------------------------------------------------------
-	//if(_sceneBase)
-	//{
-	//	_sceneBase->Update();
-	//}
+	if(_sceneBase)
+	{
+		_sceneBase->Update(); // Worldの外にあるのでBattle中もちゃんと動く！
+	}
 
 	// ---------------------------------------------------------
 	// D. 【共通】カメラや制限時間などの環境更新
 	// ---------------------------------------------------------
 	if(_camera)
 	{
-		_camera->Process();
+		_camera->Process(); // 👈 これが外にあるのでバトル中も画面がフリーズしない
 	}
 
 
@@ -400,6 +411,8 @@ bool ModeGame::Render()
 				break;
 			}
 		}
+
+		// 2. 【運命の分岐】
 		if(enemyIndex != -1)
 		{
 			// このキャラは「敵」だった！
@@ -429,7 +442,7 @@ bool ModeGame::Render()
 		object->Render();
 	}
 
-	//_sceneBase->Render(); // ワールド中ならWorldScene、バトル中ならBattleSceneが描画される
+	_sceneBase->Render(); // ワールド中ならWorldScene、バトル中ならBattleSceneが描画される
 
 	DebugRender();// デバック描画処理
 
@@ -454,7 +467,28 @@ bool ModeGame::Render()
 	}
 
 	 SetFontSize(64);
-   
+
+ //   // 残り時間表示
+ //   unsigned long elapsed_ms = GetModeTm();
+ //   int elapsed_sec = static_cast<int>(elapsed_ms / 1000);
+ //   int remaining = _time_limit - elapsed_sec;
+	//if(remaining < 0) { remaining = 0; }
+ //   // ゲームオーバー時に確定した残り時間があればそちらを表示
+ //   int display_time;
+ //   if(_final_remaining_time >= 0)
+ //   {
+ //       display_time = _final_remaining_time;
+ //   }
+ //   else
+ //   {
+ //       display_time = remaining;
+ //   }
+
+	//if(!_is_gameover)
+	//{
+	//	DrawFormatString(500, 10, GetColor(0, 0, 0), "Time: %d", display_time);
+	//}
+    
 	int alive_count = 0;
 	for (size_t i = 0; i < _enemyAliveList.size(); ++i)
 	{
@@ -480,6 +514,17 @@ bool ModeGame::Render()
 			defeated = 0;
 		}
 		DrawFormatString(cx + 200, cy + 100, GetColor(255, 0, 0), "敵を倒した数: %d", defeated);
+        //// 残り時間も表示（時間切れなら 0）。ゲームオーバー時に確定した残り時間を使う
+        //int display_final;
+        //if(_final_remaining_time >= 0)
+        //{
+        //    display_final = _final_remaining_time;
+        //}
+        //else
+        //{
+        //    display_final = remaining;
+        //}
+        //DrawFormatString(cx + 200, cy + 200, GetColor(255, 0, 0), "残り時間: %d", display_final);
 		// 操作説明
 		DrawFormatString(cx + 50, cy + 300, GetColor(255, 0, 0), "キーボード:Zまだはパッド:Aでタイトルへ");
 		// フォントサイズを戻す（他描画に影響しないように）

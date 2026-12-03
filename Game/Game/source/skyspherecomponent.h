@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "mapbase.h"
 
 class SkySphereComponent : public Component<MapBase>

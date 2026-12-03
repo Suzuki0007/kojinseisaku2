@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "scenebase.h"
 
 class WorldScene : public SceneBase

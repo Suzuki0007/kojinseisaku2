@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "battleaction.h"
 
 class AttackAction : public BattleAction

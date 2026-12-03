@@ -169,3 +169,11 @@ end
 function IsActionOrderFinished()
     return OrderFinished == true
 end
+
+function ResetActionOrder()
+    ActionOrder = {}
+    CurrentAnimIndex = 1
+    AnimTime = 0.0
+    HasTriggerAttack = false
+    OrderFinished = false
+end

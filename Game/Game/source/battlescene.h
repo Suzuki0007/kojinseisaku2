@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "scenebase.h"
 #include "battleaction.h"
 #include "battlereceiver.h"

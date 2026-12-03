@@ -52,6 +52,26 @@ void BattleScene::Initialize()
 	_actions.clear();
 	_actions.emplace_back(std::make_unique<AttackAction>());
 
+	_isWorldScene = false;
+
+	auto* modegame = static_cast<ModeGame*>(ModeServer::GetInstance()->Get("game"));
+
+	if(modegame)
+	{
+		lua_State* L = modegame->GetLuaState();
+
+		if(L)
+		{
+			lua_getglobal(L, "ResetActionOrder");
+
+			if(lua_pcall(L, 0, 0, 0) != LUA_OK)
+			{
+				_LOG(lua_tostring(L, -1));
+				lua_pop(L, 1);
+			}
+		}
+	}
+
 	CreateBattleMembers();
 }
 
@@ -247,12 +267,15 @@ void BattleScene::Render()
 		_mapRender->Render();
 	}
 
+	SetFontSize(16);
+	int y = 0;
+	DrawFormatString(10, 150, GetColor(255, 255, 255), "コマンドバトル");
+	DrawFormatString(10, 170, GetColor(255, 255, 255), "敵（No.%d）に遭遇した！", _targetEnemyId);
+	DrawFormatString(10, 190, GetColor(255, 255, 255), "パッド:Aまたはキーボード:Enterで決定");
+	DrawFormatString(10, 210, GetColor(255, 255, 255), "十字キーでカーソル移動");
 	SetFontSize(32);
-	DrawFormatString(80, 60, GetColor(255, 255, 255), "コマンドバトル");
-	DrawFormatString(80, 105, GetColor(255, 255, 255), "敵（No.%d）に遭遇した！", _targetEnemyId);
-	DrawFormatString(80, 150, GetColor(255, 255, 255), "Aで決定、十字キーでカーソル移動");
 	// コマンド選択メニューを描画
-	_commandMenu.Render(80, 540, 42);
+	_commandMenu.Render(1000, 540, 42);
 	SetFontSize(16);
 
 	auto* modegame = static_cast<ModeGame*>(ModeServer::GetInstance()->Get("game"));
@@ -285,7 +308,8 @@ void BattleScene::Render()
 
 			if(finished)
 			{
-				DrawFormatString(80, 300, GetColor(255, 255, 0), "アクションが終了しました。AボタンでWorldに戻る");
+				DrawFormatString(400, 150, GetColor(255, 255, 0), "アクションが終了しました。");
+				DrawFormatString(400, 170, GetColor(255, 255, 0), "パッド:Aボタンまたはキーボード:EnterでWorldに戻る");
 				_isWorldScene = true;
 				return;
 			}

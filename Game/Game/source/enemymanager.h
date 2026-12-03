@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "enemyfactory.h"
 #include "objectmanagerbase.h"
 

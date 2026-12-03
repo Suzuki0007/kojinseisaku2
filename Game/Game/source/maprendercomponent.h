@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "mapbase.h"
 
 namespace map

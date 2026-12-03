@@ -120,9 +120,6 @@
     <ClInclude Include="source\tolua_cmd\luaglue_cmd.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
-    <ClInclude Include="source\luabase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="source\mapbase.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
@@ -294,9 +291,6 @@
       <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="source\tolua_cmd\luaglue_cmd.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="source\luabase.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="source\mapbase.cpp">

@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "objectbase.h"
 
 class MapBase : public ObjectBase, public IComponentBindable<MapBase>
