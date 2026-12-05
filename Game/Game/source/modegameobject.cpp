@@ -5,7 +5,6 @@
 #include "map.h"
 
 // オブジェクトの初期化
-// オブジェクトの初期化
 bool ModeGame::ObjectInitialize()
 {
 	// キューブ初期化

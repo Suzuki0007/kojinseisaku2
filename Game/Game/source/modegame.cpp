@@ -446,9 +446,9 @@ bool ModeGame::Render()
 
 	DebugRender();// デバック描画処理
 
-    // 敵のHP情報を画面に表示（生存している敵のみ）と生存カウント取得
-    // フォントサイズを小さくして表示する
-    SetFontSize(16);
+	// 敵のHP情報を画面に表示（生存している敵のみ）と生存カウント取得
+	// フォントサイズを小さくして表示する
+	SetFontSize(16);
 	if(_coL)
 	{
 		int narg = 0;
@@ -488,7 +488,7 @@ bool ModeGame::Render()
 	//{
 	//	DrawFormatString(500, 10, GetColor(0, 0, 0), "Time: %d", display_time);
 	//}
-    
+	
 	int alive_count = 0;
 	for (size_t i = 0; i < _enemyAliveList.size(); ++i)
 	{
@@ -514,17 +514,17 @@ bool ModeGame::Render()
 			defeated = 0;
 		}
 		DrawFormatString(cx + 200, cy + 100, GetColor(255, 0, 0), "敵を倒した数: %d", defeated);
-        //// 残り時間も表示（時間切れなら 0）。ゲームオーバー時に確定した残り時間を使う
-        //int display_final;
-        //if(_final_remaining_time >= 0)
-        //{
-        //    display_final = _final_remaining_time;
-        //}
-        //else
-        //{
-        //    display_final = remaining;
-        //}
-        //DrawFormatString(cx + 200, cy + 200, GetColor(255, 0, 0), "残り時間: %d", display_final);
+		//// 残り時間も表示（時間切れなら 0）。ゲームオーバー時に確定した残り時間を使う
+		//int display_final;
+		//if(_final_remaining_time >= 0)
+		//{
+		//    display_final = _final_remaining_time;
+		//}
+		//else
+		//{
+		//    display_final = remaining;
+		//}
+		//DrawFormatString(cx + 200, cy + 200, GetColor(255, 0, 0), "残り時間: %d", display_final);
 		// 操作説明
 		DrawFormatString(cx + 50, cy + 300, GetColor(255, 0, 0), "キーボード:Zまだはパッド:Aでタイトルへ");
 		// フォントサイズを戻す（他描画に影響しないように）

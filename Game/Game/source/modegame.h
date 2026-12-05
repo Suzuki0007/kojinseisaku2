@@ -1,4 +1,6 @@
-﻿#pragma once
+﻿// 授業
+
+#pragma once
 #include "lua.hpp"
 #include "modemenu.h"
 #include "charabase.h"

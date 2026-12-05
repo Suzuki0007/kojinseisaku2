@@ -59,7 +59,7 @@
     <ClInclude Include="source\Player3.h" />
     <ClInclude Include="source\playerbase.h" />
     <ClInclude Include="source\playerfactory.h" />
-    <ClInclude Include="source\PlayerManager.h" />
+    <ClInclude Include="source\playermanager.h" />
     <ClInclude Include="source\resourcepath.h" />
     <ClInclude Include="source\scenebase.h" />
     <ClInclude Include="source\scenefactory.h" />
@@ -87,7 +87,6 @@
     <ClCompile Include="source\enemybase.cpp" />
     <ClCompile Include="source\enemyfactory.cpp" />
     <ClCompile Include="source\enemymanager.cpp" />
-    <ClCompile Include="source\gameobserver.cpp" />
     <ClCompile Include="source\healthcomponent.cpp" />
     <ClCompile Include="source\jumpcomponet.cpp" />
     <ClCompile Include="source\lua_cmd.cpp" />
@@ -103,7 +102,6 @@
     <ClCompile Include="source\modemenu.cpp" />
     <ClCompile Include="source\modetitle.cpp" />
     <ClCompile Include="source\objectbase.cpp" />
-    <ClCompile Include="source\objectmanagerbase.cpp" />
     <ClCompile Include="source\pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
     </ClCompile>
@@ -111,8 +109,7 @@
     <ClCompile Include="source\player2.cpp" />
     <ClCompile Include="source\Player3.cpp" />
     <ClCompile Include="source\playerbase.cpp" />
-    <ClCompile Include="source\playerfactory.cpp" />
-    <ClCompile Include="source\PlayerManager.cpp" />
+    <ClCompile Include="source\playermanager.cpp" />
     <ClCompile Include="source\scenefactory.cpp" />
     <ClCompile Include="source\shadowmapcomponent.cpp" />
     <ClCompile Include="source\skyspherecomponent.cpp" />

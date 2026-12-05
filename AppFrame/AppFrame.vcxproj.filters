@@ -16,9 +16,6 @@
     <Filter Include="ソース ファイル\アプリケーション">
       <UniqueIdentifier>{c8977df5-4efe-4a87-8b35-205015dc0b94}</UniqueIdentifier>
     </Filter>
-    <Filter Include="ソース ファイル\モード">
-      <UniqueIdentifier>{a1896871-4149-4f64-896e-02cfc5fb8181}</UniqueIdentifier>
-    </Filter>
     <Filter Include="ソース ファイル\入力">
       <UniqueIdentifier>{e7c6cf7b-f20d-40ad-8288-f190a21d127d}</UniqueIdentifier>
     </Filter>
@@ -27,9 +24,6 @@
     </Filter>
     <Filter Include="ヘッダー ファイル\入力">
       <UniqueIdentifier>{063b1ff8-4355-460c-9cbb-72b588ec0beb}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="ヘッダー ファイル\モード">
-      <UniqueIdentifier>{fb319326-cb77-4d14-843c-d842240cb73e}</UniqueIdentifier>
     </Filter>
     <Filter Include="ソース ファイル\lua">
       <UniqueIdentifier>{8644dc12-86f8-4ecb-8747-e95c59af6d98}</UniqueIdentifier>
@@ -40,37 +34,127 @@
     <Filter Include="ソース ファイル\lua\tolua">
       <UniqueIdentifier>{a6e43c1e-0ed3-4d73-924c-84cb9c5d2411}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\モードベース">
+      <UniqueIdentifier>{a1896871-4149-4f64-896e-02cfc5fb8181}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\モードベース\モードサーバー">
+      <UniqueIdentifier>{da3afdc9-c6a8-406d-a5b7-2a648da54f50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\入力\キーボード">
+      <UniqueIdentifier>{2a0f4bea-9957-4c9d-a648-5a766852afe8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\入力\パッド">
+      <UniqueIdentifier>{56b2bbd9-e152-492c-9ba9-e1d0167828e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\アニメーション管理">
+      <UniqueIdentifier>{18896042-ddf4-4b02-9be6-2fe1130440bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ファイルの読み書き">
+      <UniqueIdentifier>{ae9f79ca-f38f-4798-a5cd-be4b1fc93caf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\時間管理">
+      <UniqueIdentifier>{29715947-a5ea-4ea8-b83f-0d3bc3594910}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\文字変換">
+      <UniqueIdentifier>{06672f87-492a-4bd2-89d9-f04adc533380}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\モードベース">
+      <UniqueIdentifier>{fb319326-cb77-4d14-843c-d842240cb73e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\モードベース\モードサーバー">
+      <UniqueIdentifier>{c4999d82-deef-4601-bc3e-ceca0772ea94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\入力\入力の設計図">
+      <UniqueIdentifier>{05670f98-4b86-470e-a8d7-87eaeaf9ab2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\キーボード">
+      <UniqueIdentifier>{87c25bb2-821a-4a9c-a914-bbc0b99b96ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\パッド">
+      <UniqueIdentifier>{50111a51-baa8-4b08-a5d6-e5dc0764a4c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アクタ">
+      <UniqueIdentifier>{d6a9bc7e-584b-4d1d-bd00-a07b366cef6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\コンポーネント管理">
+      <UniqueIdentifier>{5471f53e-3272-447e-864d-dd406009d514}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アニメーション情報">
+      <UniqueIdentifier>{d53fd348-7c35-4bc0-9f00-2cdf34a54399}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アニメーション管理">
+      <UniqueIdentifier>{dd61854e-49cd-40f2-b218-1d3ac737eb10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\アプリケーション">
+      <UniqueIdentifier>{71b43969-d6f8-45eb-9a18-e36a05362a95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ファイルの読み書き">
+      <UniqueIdentifier>{069f8c2e-5150-4e3f-b049-a1c765a00a8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\コンポーネント\コンポーネントの紐付け">
+      <UniqueIdentifier>{647783a1-c8b5-4e40-99b2-bdc33560cce3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\マトリックス">
+      <UniqueIdentifier>{c944b89d-add8-4b47-b82e-7c3bafe547f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\マトリックス\マトリックスとDXLib変換">
+      <UniqueIdentifier>{5e579d6c-c8f6-4225-a210-23adab0e27f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\数学">
+      <UniqueIdentifier>{e7859330-b1bc-488d-918c-d8bfa08fcf9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\リソースの窓口">
+      <UniqueIdentifier>{b9ab7bdc-3cea-43a2-992b-5115eb2b3dc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\入力\入力の道具">
+      <UniqueIdentifier>{bf3d1307-710e-4972-847e-da1c85a7e498}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\入力\入力の道具">
+      <UniqueIdentifier>{19f1cf82-c405-4c2e-a7f8-64462bf9124e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\リソースサーバー">
+      <UniqueIdentifier>{9b7a04e2-ec7b-4e34-9571-17ec801be82e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\安全なハンドル">
+      <UniqueIdentifier>{977bd303-688e-4631-847f-30c00843d43e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\シングルトン">
+      <UniqueIdentifier>{b8857dde-e509-4fbb-880c-e6e94323b787}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ステートマシーン">
+      <UniqueIdentifier>{78d4e589-ad52-478d-925f-9f7a7e312849}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\時間管理">
+      <UniqueIdentifier>{0cd3658a-c5f3-4741-a88a-44191bf07053}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\文字変換">
+      <UniqueIdentifier>{205f606b-205b-4c84-9165-fc19c7496069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\マクロ">
+      <UniqueIdentifier>{2499770b-a192-4965-842e-87946fc8fdee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ベクトル">
+      <UniqueIdentifier>{17dfee0a-7b0c-41c7-b327-d0691e345d08}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ベクトル\ベクトルとDXLib変換">
+      <UniqueIdentifier>{6c1eaca0-6b69-4912-9dad-a7deafdecd56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ベクトル\ベクトルまとめ">
+      <UniqueIdentifier>{a5631b8a-7197-4a95-b319-dbdabb173314}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="source\Application\winmain.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
-    <ClCompile Include="source\Manager\timemanager.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
     <ClCompile Include="source\Application\applicationbase.cpp">
       <Filter>ソース ファイル\アプリケーション</Filter>
     </ClCompile>
-    <ClCompile Include="source\Mode\ModeServer.cpp">
-      <Filter>ソース ファイル\モード</Filter>
-    </ClCompile>
     <ClCompile Include="source\Mode\ModeBase.cpp">
-      <Filter>ソース ファイル\モード</Filter>
-    </ClCompile>
-    <ClCompile Include="source\Input\inputlocator.cpp">
-      <Filter>ソース ファイル\入力</Filter>
-    </ClCompile>
-    <ClCompile Include="source\Input\keyboardinput.cpp">
-      <Filter>ソース ファイル\入力</Filter>
-    </ClCompile>
-    <ClCompile Include="source\Input\padinput.cpp">
-      <Filter>ソース ファイル\入力</Filter>
+      <Filter>ソース ファイル\モードベース</Filter>
     </ClCompile>
     <ClCompile Include="source\pch.cpp">
       <Filter>ソース ファイル\入力</Filter>
-    </ClCompile>
-    <ClCompile Include="source\CFile\CFile.cpp">
-      <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="source\lua\lua_src\lapi.c">
       <Filter>ソース ファイル\lua\lua</Filter>
@@ -183,84 +267,42 @@
     <ClCompile Include="source\lua\tolua_src\tolua_to.c">
       <Filter>ソース ファイル\lua\tolua</Filter>
     </ClCompile>
-    <ClCompile Include="source\CFile\utf8sjis.cpp">
-      <Filter>ソース ファイル</Filter>
+    <ClCompile Include="source\Mode\ModeServer.cpp">
+      <Filter>ソース ファイル\モードベース\モードサーバー</Filter>
     </ClCompile>
-    <ClCompile Include="source\Handle\safehandle.cpp">
-      <Filter>ソース ファイル</Filter>
+    <ClCompile Include="source\Input\inputlocator.cpp">
+      <Filter>ソース ファイル\入力\入力の道具</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Input\keyboardinput.cpp">
+      <Filter>ソース ファイル\入力\キーボード</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Input\padinput.cpp">
+      <Filter>ソース ファイル\入力\パッド</Filter>
     </ClCompile>
     <ClCompile Include="source\Manager\animationmanager.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\アニメーション管理</Filter>
     </ClCompile>
-    <ClCompile Include="source\animation\animationclip.cpp">
-      <Filter>ソース ファイル</Filter>
+    <ClCompile Include="source\CFile\CFile.cpp">
+      <Filter>ソース ファイル\ファイルの読み書き</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Manager\timemanager.cpp">
+      <Filter>ソース ファイル\時間管理</Filter>
+    </ClCompile>
+    <ClCompile Include="source\CFile\utf8sjis.cpp">
+      <Filter>ソース ファイル\文字変換</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\appframe.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
-    <ClInclude Include="source\Application\utilmacro.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Application\applicationbase.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\CFile\CFile.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\mymath.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Manager\timemanager.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\singleton.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\math\vector4.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Component\actor.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="source\Component\component.h">
       <Filter>ヘッダー ファイル\コンポーネント</Filter>
     </ClInclude>
-    <ClInclude Include="source\Component\componentowner.h">
-      <Filter>ヘッダー ファイル\コンポーネント</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Input\keyboardinput.h">
-      <Filter>ヘッダー ファイル\入力</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Input\inputlocator.h">
-      <Filter>ヘッダー ファイル\入力</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Input\inputdevice.h">
-      <Filter>ヘッダー ファイル\入力</Filter>
-    </ClInclude>
     <ClInclude Include="source\Mode\ModeBase.h">
-      <Filter>ヘッダー ファイル\モード</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Mode\ModeServer.h">
-      <Filter>ヘッダー ファイル\モード</Filter>
-    </ClInclude>
-    <ClInclude Include="source\Input\padinput.h">
-      <Filter>ヘッダー ファイル\入力</Filter>
+      <Filter>ヘッダー ファイル\モードベース</Filter>
     </ClInclude>
     <ClInclude Include="source\pch.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\math\vector4operator.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\math\vectorconvert.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\math\matrix4.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="source\math\matrix4convert.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
     <ClInclude Include="source\lua\lua_src\lapi.h">
@@ -353,29 +395,83 @@
     <ClInclude Include="source\lua\lua_src\lua.h">
       <Filter>ソース ファイル\lua\lua</Filter>
     </ClInclude>
-    <ClInclude Include="source\CFile\utf8sjis.h">
-      <Filter>ヘッダー ファイル</Filter>
+    <ClInclude Include="source\Mode\ModeServer.h">
+      <Filter>ヘッダー ファイル\モードベース\モードサーバー</Filter>
     </ClInclude>
-    <ClInclude Include="source\state\statemachine.h">
-      <Filter>ヘッダー ファイル</Filter>
+    <ClInclude Include="source\Input\inputlocator.h">
+      <Filter>ヘッダー ファイル\入力\入力の道具</Filter>
     </ClInclude>
-    <ClInclude Include="source\Resource\resourcefacade.h">
-      <Filter>ヘッダー ファイル</Filter>
+    <ClInclude Include="source\Input\inputdevice.h">
+      <Filter>ヘッダー ファイル\入力\入力の設計図</Filter>
     </ClInclude>
-    <ClInclude Include="source\Resource\resourceserver.h">
-      <Filter>ヘッダー ファイル</Filter>
+    <ClInclude Include="source\Input\keyboardinput.h">
+      <Filter>ヘッダー ファイル\キーボード</Filter>
     </ClInclude>
-    <ClInclude Include="source\Component\componentbindable.h">
-      <Filter>ヘッダー ファイル</Filter>
+    <ClInclude Include="source\Input\padinput.h">
+      <Filter>ヘッダー ファイル\パッド</Filter>
     </ClInclude>
-    <ClInclude Include="source\Handle\safehandle.h">
-      <Filter>ヘッダー ファイル</Filter>
+    <ClInclude Include="source\Component\actor.h">
+      <Filter>ヘッダー ファイル\アクタ</Filter>
     </ClInclude>
-    <ClInclude Include="source\Manager\animationmanager.h">
-      <Filter>ヘッダー ファイル</Filter>
+    <ClInclude Include="source\Component\componentowner.h">
+      <Filter>ヘッダー ファイル\コンポーネント\コンポーネント管理</Filter>
     </ClInclude>
     <ClInclude Include="source\animation\animationclip.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\アニメーション情報</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Manager\animationmanager.h">
+      <Filter>ヘッダー ファイル\アニメーション管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Application\applicationbase.h">
+      <Filter>ヘッダー ファイル\アプリケーション</Filter>
+    </ClInclude>
+    <ClInclude Include="source\CFile\CFile.h">
+      <Filter>ヘッダー ファイル\ファイルの読み書き</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Component\componentbindable.h">
+      <Filter>ヘッダー ファイル\コンポーネント\コンポーネントの紐付け</Filter>
+    </ClInclude>
+    <ClInclude Include="source\math\matrix4.h">
+      <Filter>ヘッダー ファイル\マトリックス</Filter>
+    </ClInclude>
+    <ClInclude Include="source\math\matrix4convert.h">
+      <Filter>ヘッダー ファイル\マトリックス\マトリックスとDXLib変換</Filter>
+    </ClInclude>
+    <ClInclude Include="source\mymath.h">
+      <Filter>ヘッダー ファイル\数学</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Resource\resourcefacade.h">
+      <Filter>ヘッダー ファイル\リソースの窓口</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Resource\resourceserver.h">
+      <Filter>ヘッダー ファイル\リソースサーバー</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Handle\safehandle.h">
+      <Filter>ヘッダー ファイル\安全なハンドル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\singleton.h">
+      <Filter>ヘッダー ファイル\シングルトン</Filter>
+    </ClInclude>
+    <ClInclude Include="source\state\statemachine.h">
+      <Filter>ヘッダー ファイル\ステートマシーン</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Manager\timemanager.h">
+      <Filter>ヘッダー ファイル\時間管理</Filter>
+    </ClInclude>
+    <ClInclude Include="source\CFile\utf8sjis.h">
+      <Filter>ヘッダー ファイル\文字変換</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Application\utilmacro.h">
+      <Filter>ヘッダー ファイル\マクロ</Filter>
+    </ClInclude>
+    <ClInclude Include="source\math\vector4.h">
+      <Filter>ヘッダー ファイル\ベクトル</Filter>
+    </ClInclude>
+    <ClInclude Include="source\math\vectorconvert.h">
+      <Filter>ヘッダー ファイル\ベクトル\ベクトルとDXLib変換</Filter>
+    </ClInclude>
+    <ClInclude Include="source\math\vector4operator.h">
+      <Filter>ヘッダー ファイル\ベクトル\ベクトルまとめ</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

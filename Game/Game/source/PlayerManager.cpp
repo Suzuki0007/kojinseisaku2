@@ -1,5 +1,5 @@
 ﻿#include "pch.h"
-#include "PlayerManager.h"
+#include "playermanager.h"
 #include "player.h"
 #include "player2.h"
 #include "Player3.h"

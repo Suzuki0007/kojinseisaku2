@@ -1,4 +1,4 @@
-#include "pch.h"
+﻿#include "pch.h"
 #include "healthcomponent.h"
 
 bool HealthComponent::IsAlive() const

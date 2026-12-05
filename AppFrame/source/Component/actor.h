@@ -1,6 +1,7 @@
 ﻿#pragma once
 #include "componentbindable.h"
 
+
 class Actor : public IComponentBindable<Actor>
 {
 public:

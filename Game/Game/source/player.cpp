@@ -558,7 +558,7 @@ bool Player::Process()
 // 描画処理
 bool Player::Render()
 {
-    base::Render();
+	base::Render();
 
 	if(_attach_index != -1)
 	{
@@ -567,7 +567,7 @@ bool Player::Render()
 
 	AnimationRender(_handle, _pos, _dir);
 
-    return true;
+	return true;
 
 }
 

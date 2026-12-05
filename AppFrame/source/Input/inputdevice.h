@@ -20,7 +20,7 @@ enum class InputButton
 	Max
 };
 
-
+// 入力デバイスの抽象クラス
 class InputDevice
 {
 public:

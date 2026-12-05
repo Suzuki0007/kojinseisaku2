@@ -1,6 +1,7 @@
 ﻿#pragma once
 #include "componentowner.h"
 
+
 template <class TOwner>
 class IComponentBindable
 {
