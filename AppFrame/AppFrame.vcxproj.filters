@@ -67,12 +67,6 @@
     <Filter Include="ヘッダー ファイル\入力\入力の設計図">
       <UniqueIdentifier>{05670f98-4b86-470e-a8d7-87eaeaf9ab2b}</UniqueIdentifier>
     </Filter>
-    <Filter Include="ヘッダー ファイル\キーボード">
-      <UniqueIdentifier>{87c25bb2-821a-4a9c-a914-bbc0b99b96ba}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="ヘッダー ファイル\パッド">
-      <UniqueIdentifier>{50111a51-baa8-4b08-a5d6-e5dc0764a4c0}</UniqueIdentifier>
-    </Filter>
     <Filter Include="ヘッダー ファイル\アクタ">
       <UniqueIdentifier>{d6a9bc7e-584b-4d1d-bd00-a07b366cef6d}</UniqueIdentifier>
     </Filter>
@@ -142,6 +136,12 @@
     <Filter Include="ヘッダー ファイル\ベクトル\ベクトルまとめ">
       <UniqueIdentifier>{a5631b8a-7197-4a95-b319-dbdabb173314}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\入力\パッド">
+      <UniqueIdentifier>{50111a51-baa8-4b08-a5d6-e5dc0764a4c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\入力\キーボード">
+      <UniqueIdentifier>{87c25bb2-821a-4a9c-a914-bbc0b99b96ba}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="source\Application\winmain.cpp">
@@ -152,9 +152,6 @@
     </ClCompile>
     <ClCompile Include="source\Mode\ModeBase.cpp">
       <Filter>ソース ファイル\モードベース</Filter>
-    </ClCompile>
-    <ClCompile Include="source\pch.cpp">
-      <Filter>ソース ファイル\入力</Filter>
     </ClCompile>
     <ClCompile Include="source\lua\lua_src\lapi.c">
       <Filter>ソース ファイル\lua\lua</Filter>
@@ -291,6 +288,9 @@
     <ClCompile Include="source\CFile\utf8sjis.cpp">
       <Filter>ソース ファイル\文字変換</Filter>
     </ClCompile>
+    <ClCompile Include="source\pch.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\appframe.h">
@@ -405,10 +405,10 @@
       <Filter>ヘッダー ファイル\入力\入力の設計図</Filter>
     </ClInclude>
     <ClInclude Include="source\Input\keyboardinput.h">
-      <Filter>ヘッダー ファイル\キーボード</Filter>
+      <Filter>ヘッダー ファイル\入力\キーボード</Filter>
     </ClInclude>
     <ClInclude Include="source\Input\padinput.h">
-      <Filter>ヘッダー ファイル\パッド</Filter>
+      <Filter>ヘッダー ファイル\入力\パッド</Filter>
     </ClInclude>
     <ClInclude Include="source\Component\actor.h">
       <Filter>ヘッダー ファイル\アクタ</Filter>
